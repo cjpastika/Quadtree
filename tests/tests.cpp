@@ -231,8 +231,8 @@ TEST_P(QuadtreeTest, AddRemoveAndFindAllIntersectionsTest)
     ASSERT_TRUE(checkIntersections(intersections1, intersections2));
 }
 
-INSTANTIATE_TEST_CASE_P(SmallValues, QuadtreeTest, ::testing::Range(1ul, 200ul));
-INSTANTIATE_TEST_CASE_P(Power10, QuadtreeTest, ::testing::Values(1, 10, 100, 1000, 10000));
+INSTANTIATE_TEST_CASE_P(SmallValues, QuadtreeTest, ::testing::Range(std::size_t(1), std::size_t(200)));
+INSTANTIATE_TEST_CASE_P(Power10, QuadtreeTest, ::testing::Values(std::size_t(1), std::size_t(10), std::size_t(100), std::size_t(1000), std::size_t(10000)));
 
 int main(int argc, char **argv)
 {
